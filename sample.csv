@@ -1,0 +1,51 @@
+company_name,domain,stack_description,domain_authority,country,server_platform,hiring_status,source
+GitHub,github.com,Anthropic and OpenAI,85,United States,GitHub Pages,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Cloudflare,cloudflare.com,Anthropic and OpenAI,79,Global,Cloudflare,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Box,box.com,Anthropic and OpenAI,75,United States,Cloudflare,Hiring (6 open roles),https://web.mktg.box.com/en-ca/legal/subprocessors
+SurveyMonkey,surveymonkey.com,Anthropic and OpenAI,74,United States,Nginx,Not hiring,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Asana,asana.com,Anthropic and OpenAI,69,United States,Netlify,Hiring (133 open roles),https://asana.com/it/terms/subprocessors
+HackerOne,hackerone.com,Anthropic and OpenAI,69,United States,Cloudflare,Not hiring,https://www.hackerone.com/terms/subprocessors
+Redis,redis.io,Anthropic and OpenAI,68,United States,Cloudflare,Not hiring,https://redis.io/legal/subprocessors/
+Zapier,zapier.com,Anthropic and OpenAI,68,United States,Nginx,Not hiring,https://zapier.com/legal/subprocessors
+AppsFlyer,appsflyer.com,Anthropic and OpenAI,67,United States,Af Wh Impressions S2S Api,Not hiring,https://www.appsflyer.com/legal/subprocessors/
+Gallup.com,gallup.com,Anthropic and OpenAI,67,United States,Microsoft IIS,Not hiring,https://www.gallup.com/329909/sub-processor.aspx
+Twilio,twilio.com,Anthropic and OpenAI,66,United States,Vercel,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Ahrefs,ahrefs.com,Anthropic and OpenAI,65,Singapore,Cloudflare,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Perplexity AI,perplexity.ai,Anthropic and OpenAI,65,United States,Cloudflare,Not hiring,https://trust.perplexity.ai/subprocessors
+Twilio,segment.com,Anthropic and OpenAI,65,United States,Nginx,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Zoom,zoom.com,Anthropic and OpenAI,65,United States,Apache,Not hiring,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+Airtable,airtable.com,Anthropic and OpenAI,64,United States,Apache,Not hiring,https://www.airtable.com/company/subprocessors
+ClickUp,clickup.com,Anthropic and OpenAI,64,United States,Amazon CloudFront,Not hiring,https://clickup.com/terms/dpa/subprocessors
+Feedly,feedly.com,Anthropic and OpenAI,64,United States,Cloudflare,Not hiring,https://feedly.com/legal/subprocessors
+LangChain,langchain.com,Anthropic and OpenAI,64,United States,Vercel,Not hiring,https://trust.langchain.com/subprocessors
+Flipsnack,flipsnack.com,Anthropic and OpenAI,63,United States,Flipsnackserver,Not hiring,https://legal.flipsnack.com/flipsnack-sub-processors
+Intercom,intercom.com,Anthropic and OpenAI,63,United States,Nginx,Not hiring,https://www.intercom.com/legal/subprocessors-list
+Hemingwayapp,hemingwayapp.com,Anthropic and OpenAI,62,United States,Cloudflare,Not hiring,https://hemingwayapp.com/legal/subprocessor-list
+Crowdin,crowdin.com,Anthropic and OpenAI,61,Estonia,Nginx,Not hiring,https://support.crowdin.com/sub-processors/
+Datadog,datadoghq.com,Anthropic and OpenAI,61,United States,Amazon S3,Not hiring,https://www.datadoghq.com/legal/subprocessors/
+Luma,luma.com,Anthropic and OpenAI,61,United States,Cloudflare,Not hiring,https://luma.com/subprocessors
+Brightcove,brightcove.com,Anthropic and OpenAI,60,United States,Amazon S3,Not hiring,https://www.brightcove.com/legal/services-subprocessors
+Klaviyo,klaviyo.com,Anthropic and OpenAI,60,United States,Nginx,Not hiring,https://www.klaviyo.com/legal/subprocessors
+Algolia,algolia.com,Anthropic and OpenAI,59,United States,Google Cloud,Not hiring,https://www.algolia.com/policies/infrastructure-and-sub-processors
+Grafana Labs,grafana.com,Anthropic and OpenAI,59,United Kingdom,Nginx,Not hiring,https://grafana.com/legal/list-of-subprocessors/
+Hubstaff,hubstaff.com,Anthropic and OpenAI,59,United States,Cloudflare,Not hiring,https://trust.hubstaff.com/subprocessors
+LexisNexis,lexisnexis.com,Anthropic and OpenAI,59,United Kingdom,Apache,Not hiring,https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+CodeSignal,codesignal.com,Anthropic and OpenAI,58,United States,Vercel,Not hiring,https://trust.codesignal.com/subprocessors
+Descript,descript.com,Anthropic and OpenAI,58,United States,Nginx,Not hiring,https://www.descript.com/subprocessors
+Help Scout,helpscout.com,Anthropic and OpenAI,58,United States,Vercel,Not hiring,https://www.helpscout.com/company/legal/sub-processors/
+Otter.ai,otter.ai,Anthropic and OpenAI,58,United States,Cloudflare,Not hiring,https://otter.ai/subprocessors
+Replit,replit.com,Anthropic and OpenAI,58,United States,Cloudflare,Not hiring,https://replit.com/subprocessors
+Rapid7,rapid7.com,Anthropic and OpenAI,57,United States,Cloudflare,Hiring (20 open roles),https://www.rapid7.com/legal/subprocessors/
+8x8,8x8.com,Anthropic and OpenAI,57,United States,Netlify,Not hiring,https://trust.8x8.com/subprocessors
+Expensify,expensify.com,Anthropic and OpenAI,57,United States,Cloudflare,Not hiring,https://trust.expensify.com/subprocessors
+Writesonic,writesonic.com,Anthropic and OpenAI,57,United States,Cloudflare,Not hiring,https://writesonic.com/legal/dpa
+You.com,you.com,Anthropic and OpenAI,57,United States,Cloudflare,Not hiring,https://trust.you.com/subprocessors
+Yotpo,yotpo.com,Anthropic and OpenAI,56,Israel,Nginx,Hiring (67 open roles),https://www.yotpo.com/subprocessors/
+Cal.com,cal.com,Anthropic and OpenAI,56,United States,Cloudflare,Not hiring,https://trust.cal.com/subprocessors
+DataCamp,datacamp.com,Anthropic and OpenAI,56,United States,Cloudflare,Not hiring,https://trust.datacamp.com/subprocessors
+The Predictive Index,predictiveindex.com,Anthropic and OpenAI,56,United States,Cloudflare,Not hiring,https://www.predictiveindex.com/privacy/subprocessors/
+ZeroBounce,zerobounce.net,Anthropic and OpenAI,56,United States,Cloudflare,Not hiring,https://www.zerobounce.net/docs/about-zerobounce/subprocessors-and-service-providers
+Fly,fly.io,Anthropic and OpenAI,55,United States,Nginx,Not hiring,https://fly.io/legal/sub-processors/
+Fullstory,fullstory.com,Anthropic and OpenAI,55,United States,Netlify,Not hiring,https://www.fullstory.com/legal/subprocessor-list/
+Jasper,jasper.ai,Anthropic and OpenAI,55,United States,Vercel,Not hiring,https://www.jasper.ai/legal/sub-processors
+Jobber,getjobber.com,Anthropic and OpenAI,55,United States,Cloudflare,Not hiring,https://www.getjobber.com/subprocessors/
